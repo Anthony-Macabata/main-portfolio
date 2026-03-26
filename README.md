@@ -1,85 +1,91 @@
-<h1 align="center">Anthony R. Macabata</h1>
+# <div align="center">Anthony R. Macabata, ECE, ECT</div>
 
-<p align="center">
-  <img src="https://i.imgur.com/bAyfZ25.png" width="150" alt="Licensed Electronics Technician (ECT)"/>  
-  <img src="https://i.imgur.com/bAyfZ25.png" width="150" alt="Licensed Electronics Engineer (ECE)"/>  
-</p>
+<div align="center">
 
----
+<img src="https://i.imgur.com/bAyfZ25.png" width="120" style="border-radius:50%; border: 3px solid #24292e;" />
 
-## 💡 About Me
+**Licensed Electronics Engineer & Technician**  
+*Specializing in Network Infrastructure, Systems Administration, and Virtualization*
 
-I am a **Licensed Electronics Engineer (ECE)** and **Electronics Technician (ECT)** with hands-on experience in **network engineering and systems administration**, specializing in **MikroTik routing and Windows Server environments**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaberPendragonn)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engineer.anthony.macabata@gmail.com)
 
-I design, build, and document **real-world IT infrastructure labs** that simulate enterprise environments—focusing on **network segmentation, security, and centralized system management**.
-
----
-
-## 🛠 Core Skills
-
-### 🔌 Networking
-- MikroTik RouterOS *(Routing · NAT · Firewall · VPN · VLANs …)*  
-- TCP/IP, Subnetting, Network Design  
-- Troubleshooting & Network Optimization  
-
-### 🖥 Systems Administration
-- Windows Server *(Active Directory · DNS · DHCP · Group Policy …)*  
-- Virtualization & Domain Management  
-
-### ⚙️ Tools & Technologies
-<p align="left">
-  <img src="https://i.imgur.com/giz2X3y.png" width="50" alt="MikroTik"/>  
-  <img src="https://i.imgur.com/fN0DZaX.png" width="50" alt="WinBox"/>  
-  <img src="https://i.imgur.com/ZanTLkR.png" width="50" alt="GNS3"/>  
-  <img src="https://i.imgur.com/bAyfZ25.png" width="50" alt="VirtualBox"/>  
-  <img src="https://i.imgur.com/DOZcEtL.png" width="50" alt="VMware"/>  
-  <img src="https://i.imgur.com/SiCyQrz.png" width="50" alt="Windows Server/AD"/>  
-  <img src="https://i.imgur.com/azY7EfE.png" width="50" alt="PowerShell"/>  
-  <img src="https://i.imgur.com/d6wCzdZ.png" width="50" alt="Git & GitHub"/>  
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Work
-
-### 🔗 Network & Systems Engineering Labs  
-👉 [Portfolio Repository](https://github.com/SaberPendragonn/network-and-systems-portfolio)
-
-A curated collection of hands-on lab projects demonstrating skills in:
-- Enterprise network design using MikroTik  
-- VLAN segmentation, routing, NAT, and firewall configuration  
-- Windows Server deployment with Active Directory integration  
-- DNS, DHCP, and Group Policy implementation  
+### 💡 Professional Summary
+I am a dual-licensed Electronics Engineer and Technician with hands-on experience in designing, deploying, and securing enterprise-grade network infrastructures. I specialize in bridging physical electronics with IT systems, delivering **scalable virtualization**, **automated system management**, and **robust security architectures**. My focus is on creating highly available, documented environments that meet industry standards and enable operational excellence.
 
 ---
 
-## 📜 Certification
-
-<p align="center">
-  <img src="https://i.imgur.com/9cShMBx.png" width="120" alt="MikroTik MTCNA"/>
-</p>
-
-**MikroTik Certified Network Associate (MTCNA)**
-
----
-
-## 🏢 Internship Experience
-
-<p align="center">
-  <img src="https://i.imgur.com/AIWXhUV.png" width="200" alt="DMCI"/>
-</p>
-
-**D.M. Consunji, Inc. (DMCI)** – 2025  
-
-- Participated in planning and inspection of structured cabling systems  
-- Observed real-world IT infrastructure deployment (patch panels, labeling, layout)  
-- Gained exposure to enterprise-level network implementation  
+### 🚀 Core Competencies
+- **Network Design & Routing:** VLAN segmentation, OSPF/BGP, multi-site connectivity  
+- **Systems Administration:** Active Directory, DNS/DHCP, GPOs, Windows Server environments  
+- **Virtualization & High Availability:** VMware ESXi, VirtualBox, sandbox clusters, disaster recovery  
+- **Infrastructure Security:** Firewalls, ACLs, NAT, perimeter hardening, secure routing  
+- **Automation & Scripting:** PowerShell, infrastructure automation, configuration management  
+- **Technical Documentation:** Network diagrams, patch panel maps, system schematics  
 
 ---
 
-## 📚 Trainings & Seminars
+### 📂 Projects & Portfolio
+#### [Enterprise Network & Systems Engineering Portfolio](https://github.com/SaberPendragonn/network-and-systems-portfolio)
+*Production-grade simulations, server deployments, and network hardening exercises.*
 
-- Fire Detection & Alarm Systems (FDAS) Training  
+- **Network Architecture:** Designed multi-site VLANs, implemented OSPF/BGP routing in **MikroTik (RouterOS)** and GNS3 simulations.  
+- **Systems Administration:** Built Active Directory domains with integrated DNS, DHCP, and GPO automation.  
+- **Virtualization & HA:** Created isolated ESXi and VirtualBox sandboxes to validate failover clusters and disaster recovery.  
+- **Infrastructure Security:** Applied Firewall Filters, ACLs, and NAT policies to strengthen perimeter security.
+
+---
+
+### 🏢 Professional Experience
+**D.M. Consunji, Inc. (DMCI)** | *Engineering Intern* | *2025*  
+- Conducted inspections and QA for **Structured Cabling Systems** across large-scale projects.  
+- Standardized technical documentation, including patch panel mapping and network schematics.  
+- Ensured auxiliary systems deployment complied with IT infrastructure standards and best practices.
+
+---
+
+### 🛠 Tech Stack
+
+<table align="center" cellspacing="15">
+<tr>
+<td align="center">
+<img src="https://i.imgur.com/giz2X3y.png" width="80"><br>MikroTik
+</td>
+<td align="center">
+<img src="https://i.imgur.com/fN0DZaX.png" width="65"><br>WinBox
+</td>
+<td align="center">
+<img src="https://i.imgur.com/ZanTLkR.png" width="65"><br>GNS3
+</td>
+<td align="center">
+<img src="https://i.imgur.com/OHP9jkt.png" width="75"><br>VirtualBox
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://i.imgur.com/DOZcEtL.png" width="75"><br>VMware ESXi
+</td>
+<td align="center">
+<img src="https://i.imgur.com/SiCyQrz.png" width="80"><br>Windows Server
+</td>
+<td align="center">
+<img src="https://i.imgur.com/azY7EfE.png" width="70"><br>PowerShell
+</td>
+<td align="center">
+<img src="https://i.imgur.com/d6wCzdZ.png" width="75"><br>GitHub
+</td>
+</tr>
+</table>
+
+---
+
+### 📜 Certifications
+- Fire Detection & Alarm Systems (FDAS)  
 - Structured Cabling Systems  
 - Public Address & Background Music Systems (PABGM)  
 - Auxiliary Systems Training  
@@ -88,16 +94,7 @@ A curated collection of hands-on lab projects demonstrating skills in:
 
 ---
 
-## 🏆 Achievements
-
-- 🥇 Champion – Programming Contest (Python/C)  
-- 🧠 IECEP Regional Quizzer  
-- 📡 Thesis: Virtualized Wireless Sensor Network Laboratory  
-
----
-
-## 📫 Contact
-
-📧 Email: [engineer.anthony.macabata@gmail.com](mailto:engineer.anthony.macabata@gmail.com)  
-🔗 LinkedIn: [linkedin.com/in/yourusername](https://linkedin.com/in/yourusername)  
-🔗 GitHub: [github.com/SaberPendragonn](https://github.com/SaberPendragonn)
+### 🏆 Achievements
+- Champion — Programming Contest *(Python/C)*  
+- IECEP Regional Quizzer  
+- Thesis: *Virtualized Wireless Sensor Network Laboratory*  
